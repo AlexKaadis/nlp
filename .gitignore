@@ -1,0 +1,30 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Marimo
+__marimo__/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE
+.vscode/
+.idea/
+
+# Environment
+.env
+.env.*
+
+# Models and datasets
+*.pth
+*.pt
+*.ckpt
+*.safetensors
+data/MNIST/
+news_dataset/
+
+# System
+Thumbs.db
+.DS_Store
